@@ -1,0 +1,21 @@
+---
+import { whatsappLink } from "../data/site";
+
+const cateringUrl = whatsappLink("Halo Naads Kitchen, saya ingin bertanya tentang layanan katering untuk acara saya.");
+---
+
+<section class="catering section" id="katering">
+  <div class="container catering-grid">
+    <div class="catering-visual">
+      <div class="catering-image"><img src="/images/menu-chicken.jpg" alt="Ilustrasi hidangan untuk dinikmati bersama" width="900" height="733" loading="lazy" /><span class="image-label">FOTO ILUSTRASI</span></div>
+      <div class="catering-badge"><span>UNTUK MOMEN</span><strong>istimewa</strong><span>✳ BERSAMA ✳</span></div>
+    </div>
+    <div class="catering-copy">
+      <div class="eyebrow"><span class="eyebrow-line"></span> KATERING NAADS KITCHEN</div>
+      <h2>Acara lebih hangat,<br /><em>urusan makan lebih mudah.</em></h2>
+      <p>Arisan, pertemuan, acara keluarga, atau kebutuhan makan bersama lainnya? Ceritakan kebutuhan Anda, dan mari diskusikan pilihan katering yang sesuai.</p>
+      <div class="catering-tags"><span>ACARA KELUARGA</span><span>PERTEMUAN</span><span>MAKAN BERSAMA</span></div>
+      <a class="button button-dark" href={cateringUrl} target="_blank" rel="noopener noreferrer">Diskusi katering <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>

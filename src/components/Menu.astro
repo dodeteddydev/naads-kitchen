@@ -1,0 +1,38 @@
+---
+import { menu } from "../data/menu";
+import { whatsappLink } from "../data/site";
+
+const menuUrl = whatsappLink("Halo Naads Kitchen, boleh minta informasi menu yang tersedia dan harganya?");
+---
+
+<section class="menu-section section" id="menu">
+  <div class="container">
+    <div class="section-heading">
+      <div>
+        <div class="eyebrow"><span class="eyebrow-line"></span> INSPIRASI DARI DAPUR KAMI</div>
+        <h2>Ada cerita di setiap <em>hidangan.</em></h2>
+      </div>
+      <p>Dari lauk rumahan hingga sajian untuk dinikmati bersama, selalu ada alasan untuk berkumpul di meja makan.</p>
+    </div>
+    <div class="menu-grid">
+      {menu.map((item, index) => (
+        <article class="menu-card">
+          <div class="menu-image">
+            <img src={item.image} alt={item.alt} width="900" height="900" loading="lazy" />
+            <span class="menu-number">0{index + 1}</span>
+            <span class="image-label">FOTO ILUSTRASI</span>
+          </div>
+          <div class="menu-card-body">
+            <span class="card-category">{item.category}</span>
+            <h3>{item.name}</h3>
+            <p>{item.description}</p>
+          </div>
+        </article>
+      ))}
+    </div>
+    <div class="menu-disclaimer">
+      <p>Menu dan foto di atas adalah ilustrasi. Ketersediaan serta harga dapat ditanyakan langsung kepada kami.</p>
+      <a class="text-link" href={menuUrl} target="_blank" rel="noopener noreferrer">Tanya menu tersedia <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>

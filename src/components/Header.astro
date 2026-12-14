@@ -1,0 +1,28 @@
+---
+import { whatsappLink } from "../data/site";
+
+const orderUrl = whatsappLink("Halo Naads Kitchen, saya ingin bertanya tentang menu dan pemesanan.");
+---
+
+<header class="site-header">
+  <nav class="container nav" aria-label="Navigasi utama">
+    <a class="brand" href="#beranda" aria-label="Naads Kitchen, kembali ke beranda">
+      <img src="/images/logo-horizontal.png" alt="Naads Kitchen" width="2400" height="933" />
+    </a>
+    <div class="nav-links">
+      <a href="#tentang">Tentang</a>
+      <a href="#menu">Menu</a>
+      <a href="#katering">Katering</a>
+      <a href="#cara-pesan">Cara pesan</a>
+    </div>
+    <a class="button button-small button-dark nav-cta" href={orderUrl} target="_blank" rel="noopener noreferrer">
+      Pesan sekarang <span aria-hidden="true">↗</span>
+    </a>
+  </nav>
+  <nav class="mobile-nav container" aria-label="Navigasi bagian">
+    <a href="#tentang">Tentang</a>
+    <a href="#menu">Menu</a>
+    <a href="#katering">Katering</a>
+    <a href="#cara-pesan">Cara pesan</a>
+  </nav>
+</header>
